@@ -1,0 +1,46 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.yf_cache/
+.yf_cache_test/
+.yf_cache_test2/
+.yf_cache_test3/
+reports/
+frontend/node_modules/
+frontend/.npm-cache/
+frontend/dist/
+backend/__pycache__/
+backend/**/*.pyc
+.git/
+.gitignore
+backend/.env
+.env
+.env.*
+!.env.example
+
+# Local state / artefacts that must never ship in the image (SEC-5).
+# Patterns are anchored at the context root, so "**/" is needed to match in subdirs.
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.sqlite*
+.venv*/
+output/
+data/bars/
+data/cache/
+data/backtest_store/
+.playwright-cli/
+assets/screenshots/
+test-results/
+coverage.xml
+pytest-report.xml
+.coverage
+**/node_modules/
+.swarm/
+.forge/
+build/
+dist/

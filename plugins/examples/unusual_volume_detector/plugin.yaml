@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: unusual_volume_detector
+version: 0.3.0
+author: OpenTerminalUI
+description: Flags a closed bar whose volume is above two times the average of the previous 20 bars
+dependencies: []
+entry_point: plugins.examples.unusual_volume_detector.main
+required_permissions:
+  - read_quotes
+  - create_alerts
